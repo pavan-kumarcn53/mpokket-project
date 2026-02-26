@@ -1,0 +1,204 @@
+2026-02-27T01:22:40.615+05:30  INFO 760 --- [main] com.mpokket.mpokket.MpokketApplication   : Starting MpokketApplication using Java 17.0.12 with PID 760 (D:\Intelij Idea Projects\Mpokket\mpokket\target\classes started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T01:22:40.620+05:30  INFO 760 --- [main] com.mpokket.mpokket.MpokketApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T01:22:42.948+05:30  INFO 760 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T01:22:43.127+05:30  INFO 760 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 157 ms. Found 2 JPA repository interfaces.
+2026-02-27T01:22:45.556+05:30  INFO 760 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-02-27T01:22:45.596+05:30  INFO 760 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-27T01:22:45.597+05:30  INFO 760 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.26]
+2026-02-27T01:22:45.735+05:30  INFO 760 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-27T01:22:45.736+05:30  INFO 760 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5026 ms
+2026-02-27T01:22:46.585+05:30  INFO 760 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T01:22:46.776+05:30  INFO 760 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T01:22:46.863+05:30  INFO 760 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T01:22:47.475+05:30  INFO 760 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T01:22:47.535+05:30  INFO 760 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T01:22:48.092+05:30  INFO 760 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@799cf32d
+2026-02-27T01:22:48.095+05:30  INFO 760 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T01:22:49.440+05:30  INFO 760 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T01:22:49.492+05:30  INFO 760 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T01:22:50.698+05:30  WARN 760 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T01:22:52.769+05:30  INFO 760 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 28 endpoints beneath base path '/actuator'
+2026-02-27T01:22:52.948+05:30  INFO 760 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-02-27T01:22:52.976+05:30  INFO 760 --- [main] com.mpokket.mpokket.MpokketApplication   : Started MpokketApplication in 13.288 seconds (process running for 14.073)
+2026-02-27T01:25:30.101+05:30  INFO 760 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-27T01:25:30.103+05:30  INFO 760 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-27T01:25:30.107+05:30  INFO 760 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-02-27T01:25:30.676+05:30 DEBUG 760 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select ir1_0.idempotency_key,ir1_0.user_id from idempotency_keys ir1_0 where ir1_0.idempotency_key=?
+2026-02-27T01:25:30.720+05:30 DEBUG 760 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select u1_0.user_id,u1_0.created_at,u1_0.email,u1_0.name,u1_0.phone from users u1_0 where u1_0.user_id=?
+2026-02-27T01:25:30.802+05:30 DEBUG 760 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : insert into users (created_at,email,name,phone,user_id) values (?,?,?,?,?)
+2026-02-27T01:25:30.832+05:30 DEBUG 760 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select ir1_0.idempotency_key,ir1_0.user_id from idempotency_keys ir1_0 where ir1_0.idempotency_key=?
+2026-02-27T01:25:30.837+05:30 DEBUG 760 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : insert into idempotency_keys (user_id,idempotency_key) values (?,?)
+2026-02-27T01:25:30.933+05:30  INFO 760 --- [http-nio-8080-exec-1] c.m.m.logging.RequestLoggingFilter       : RequestId=0e7528ca-db14-486d-b03d-b9ccb76843d2, Method=POST, URI=/user, Latency=799ms
+2026-02-27T01:34:21.418+05:30  INFO 760 --- [http-nio-8080-exec-4] c.m.m.logging.RequestLoggingFilter       : RequestId=530676d6-9732-4af5-81dc-d2d62c33bab2, Method=GET, URI=/favicon.ico, Latency=42ms
+2026-02-27T02:28:30.076+05:30  INFO 760 --- [http-nio-8080-exec-6] c.m.m.logging.RequestLoggingFilter       : RequestId=ad3bcc08-f3a4-4d41-be71-fd3e2f5fc83f, Method=GET, URI=/favicon.ico, Latency=172ms
+2026-02-27T03:01:27.959+05:30  INFO 11896 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 11896 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:01:27.961+05:30  INFO 11896 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:01:30.162+05:30  INFO 11896 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:01:30.276+05:30  INFO 11896 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 95 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:01:31.976+05:30  INFO 11896 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:01:32.121+05:30  INFO 11896 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:01:32.205+05:30  INFO 11896 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:01:32.855+05:30  INFO 11896 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:01:32.934+05:30  INFO 11896 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:01:33.557+05:30  INFO 11896 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1760e688
+2026-02-27T03:01:33.560+05:30  INFO 11896 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:01:35.073+05:30  INFO 11896 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:01:35.208+05:30  INFO 11896 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:01:37.127+05:30  WARN 11896 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:01:39.716+05:30  INFO 11896 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:01:39.893+05:30  INFO 11896 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 12.442 seconds (process running for 14.04)
+2026-02-27T03:01:40.836+05:30  INFO 11896 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:01:40.843+05:30  INFO 11896 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:01:40.860+05:30  INFO 11896 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:01:57.070+05:30  INFO 16832 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 16832 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:01:57.074+05:30  INFO 16832 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:01:59.063+05:30  INFO 16832 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:01:59.177+05:30  INFO 16832 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 100 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:02:00.854+05:30  INFO 16832 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:02:00.973+05:30  INFO 16832 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:02:01.040+05:30  INFO 16832 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:02:01.654+05:30  INFO 16832 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:02:01.707+05:30  INFO 16832 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:02:02.237+05:30  INFO 16832 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5c60f096
+2026-02-27T03:02:02.241+05:30  INFO 16832 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:02:03.679+05:30  INFO 16832 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:02:03.753+05:30  INFO 16832 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:02:05.569+05:30  WARN 16832 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:02:08.243+05:30  INFO 16832 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:02:08.501+05:30  INFO 16832 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 11.877 seconds (process running for 13.442)
+2026-02-27T03:02:09.317+05:30  INFO 16832 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:02:09.324+05:30  INFO 16832 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:02:09.342+05:30  INFO 16832 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:02:24.127+05:30  INFO 16864 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 16864 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:02:24.130+05:30  INFO 16864 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:02:26.097+05:30  INFO 16864 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:02:26.198+05:30  INFO 16864 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 86 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:02:27.765+05:30  INFO 16864 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:02:27.882+05:30  INFO 16864 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:02:27.949+05:30  INFO 16864 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:02:28.491+05:30  INFO 16864 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:02:28.547+05:30  INFO 16864 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:02:29.054+05:30  INFO 16864 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64fc6470
+2026-02-27T03:02:29.057+05:30  INFO 16864 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:02:30.447+05:30  INFO 16864 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:02:30.521+05:30  INFO 16864 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:02:32.465+05:30  WARN 16864 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:02:34.893+05:30  INFO 16864 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:02:35.040+05:30  INFO 16864 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 11.412 seconds (process running for 12.861)
+2026-02-27T03:02:35.853+05:30  INFO 16864 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:02:35.859+05:30  INFO 16864 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:02:35.882+05:30  INFO 16864 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:03:16.162+05:30  INFO 5916 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 5916 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:03:16.165+05:30  INFO 5916 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:03:18.716+05:30  INFO 5916 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:03:18.881+05:30  INFO 5916 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 140 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:03:20.547+05:30  INFO 5916 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:03:20.659+05:30  INFO 5916 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:03:20.717+05:30  INFO 5916 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:03:21.528+05:30  INFO 5916 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:03:21.624+05:30  INFO 5916 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:03:22.355+05:30  INFO 5916 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@631678e6
+2026-02-27T03:03:22.360+05:30  INFO 5916 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:03:24.416+05:30  INFO 5916 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:03:24.498+05:30  INFO 5916 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:03:26.137+05:30  WARN 5916 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:03:28.288+05:30  INFO 5916 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:03:28.402+05:30  INFO 5916 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 12.854 seconds (process running for 14.827)
+2026-02-27T03:03:29.227+05:30  INFO 5916 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:03:29.233+05:30  INFO 5916 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:03:29.250+05:30  INFO 5916 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:04:01.690+05:30  INFO 10932 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 10932 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:04:01.695+05:30  INFO 10932 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:04:04.481+05:30  INFO 10932 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:04:04.612+05:30  INFO 10932 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 112 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:04:06.607+05:30  INFO 10932 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:04:06.717+05:30  INFO 10932 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:04:06.799+05:30  INFO 10932 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:04:07.359+05:30  INFO 10932 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:04:07.407+05:30  INFO 10932 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:04:07.980+05:30  INFO 10932 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1760e688
+2026-02-27T03:04:07.985+05:30  INFO 10932 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:04:10.086+05:30  INFO 10932 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:04:10.192+05:30  INFO 10932 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:04:12.542+05:30  WARN 10932 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:04:15.163+05:30  INFO 10932 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:04:15.382+05:30  INFO 10932 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 14.251 seconds (process running for 15.945)
+2026-02-27T03:04:16.494+05:30  INFO 10932 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:04:16.500+05:30  INFO 10932 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:04:16.539+05:30  INFO 10932 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:08:42.354+05:30  INFO 6976 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 6976 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:08:42.356+05:30  INFO 6976 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:08:44.200+05:30  INFO 6976 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:08:44.285+05:30  INFO 6976 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:08:45.842+05:30  INFO 6976 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:08:45.981+05:30  INFO 6976 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:08:46.056+05:30  INFO 6976 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:08:46.618+05:30  INFO 6976 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:08:46.668+05:30  INFO 6976 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:08:47.170+05:30  INFO 6976 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1344f7fe
+2026-02-27T03:08:47.173+05:30  INFO 6976 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:08:48.629+05:30  INFO 6976 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:08:48.706+05:30  INFO 6976 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:08:50.574+05:30  WARN 6976 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:08:53.028+05:30  INFO 6976 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:08:53.197+05:30  INFO 6976 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 11.34 seconds (process running for 12.737)
+2026-02-27T03:08:54.005+05:30  INFO 6976 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:08:54.011+05:30  INFO 6976 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:08:54.030+05:30  INFO 6976 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:14:19.244+05:30  INFO 1836 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 1836 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:14:19.246+05:30  INFO 1836 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:14:21.178+05:30  INFO 1836 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:14:21.276+05:30  INFO 1836 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:14:22.863+05:30  INFO 1836 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:14:22.989+05:30  INFO 1836 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:14:23.073+05:30  INFO 1836 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:14:23.641+05:30  INFO 1836 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:14:23.693+05:30  INFO 1836 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:14:24.221+05:30  INFO 1836 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@631678e6
+2026-02-27T03:14:24.225+05:30  INFO 1836 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:14:25.674+05:30  INFO 1836 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:14:25.739+05:30  INFO 1836 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:14:27.612+05:30  WARN 1836 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:14:30.154+05:30  INFO 1836 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:14:30.309+05:30  INFO 1836 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 11.567 seconds (process running for 13.065)
+2026-02-27T03:14:31.134+05:30  INFO 1836 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:14:31.140+05:30  INFO 1836 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:14:31.162+05:30  INFO 1836 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:16:51.182+05:30  INFO 12596 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 12596 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:16:51.185+05:30  INFO 12596 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:16:53.211+05:30  INFO 12596 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:16:53.420+05:30  INFO 12596 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 163 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:16:55.516+05:30  INFO 12596 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:16:55.654+05:30  INFO 12596 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:16:55.740+05:30  INFO 12596 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:16:56.922+05:30  INFO 12596 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:16:57.191+05:30  INFO 12596 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:16:58.271+05:30  INFO 12596 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64fc6470
+2026-02-27T03:16:58.278+05:30  INFO 12596 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:17:00.482+05:30  INFO 12596 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:17:00.606+05:30  INFO 12596 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:17:03.846+05:30  WARN 12596 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:17:07.989+05:30  INFO 12596 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:17:08.219+05:30  INFO 12596 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 17.549 seconds (process running for 19.022)
+2026-02-27T03:17:09.418+05:30  INFO 12596 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:17:09.427+05:30  INFO 12596 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:17:09.458+05:30  INFO 12596 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-27T03:22:48.428+05:30  INFO 6064 --- [main] c.m.mpokket.MpokketApplicationTests      : Starting MpokketApplicationTests using Java 17.0.12 with PID 6064 (started by PAWAN in D:\Intelij Idea Projects\Mpokket\mpokket)
+2026-02-27T03:22:48.431+05:30  INFO 6064 --- [main] c.m.mpokket.MpokketApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-02-27T03:22:50.361+05:30  INFO 6064 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T03:22:50.456+05:30  INFO 6064 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 2 JPA repository interfaces.
+2026-02-27T03:22:52.011+05:30  INFO 6064 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T03:22:52.136+05:30  INFO 6064 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-02-27T03:22:52.210+05:30  INFO 6064 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T03:22:52.845+05:30  INFO 6064 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T03:22:52.902+05:30  INFO 6064 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T03:22:53.309+05:30  INFO 6064 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@631678e6
+2026-02-27T03:22:53.313+05:30  INFO 6064 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T03:22:54.673+05:30  INFO 6064 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T03:22:54.733+05:30  INFO 6064 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:22:56.567+05:30  WARN 6064 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T03:22:59.124+05:30  INFO 6064 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-27T03:22:59.276+05:30  INFO 6064 --- [main] c.m.mpokket.MpokketApplicationTests      : Started MpokketApplicationTests in 11.331 seconds (process running for 12.869)
+2026-02-27T03:23:00.282+05:30  INFO 6064 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T03:23:00.287+05:30  INFO 6064 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-27T03:23:00.304+05:30  INFO 6064 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
