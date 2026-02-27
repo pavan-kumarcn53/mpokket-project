@@ -31,7 +31,7 @@ public class UserService {
 
         try {
 
-            // 🔹 Check idempotency record first
+            
             IdempotencyRecord record =
                     idempotencyRepository.findById(idempotencyKey).orElse(null);
 
@@ -45,7 +45,7 @@ public class UserService {
                 return existing;
             }
 
-            // 🔹 Create new user
+           
             User user = User.builder()
                     .userId(request.getUserId())
                     .name(request.getName())
@@ -56,7 +56,7 @@ public class UserService {
 
             userRepository.save(user);
 
-            // 🔹 Save idempotency record
+          
             idempotencyRepository.save(
                     IdempotencyRecord.builder()
                             .idempotencyKey(idempotencyKey)
@@ -74,11 +74,11 @@ public class UserService {
             metricsService.incrementFailure();
             metricsService.recordLatency(System.currentTimeMillis() - start);
 
-            throw e; // 🔹 GlobalExceptionHandler will handle response
+            throw e; 
         }
     }
 
-    // 🔹 Circuit breaker fallback
+  
     public User fallbackCreate(UserRequest request,
                                String idempotencyKey,
                                Throwable t) {
