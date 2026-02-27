@@ -85,7 +85,7 @@ public class UserService {
         throw new RuntimeException("Database unavailable. Please retry later.");
     }
 
-    // 🔹 GET user
+    
     public User getUser(String id) {
         return userRepository.findById(id)
                 .orElseThrow(() -> new UserNotFoundException(id));
